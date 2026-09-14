@@ -4,7 +4,7 @@ A lightweight Python utility to convert `.mov` / `.MOV` video files to `.mp4` fo
 
 ## Prerequisites
 
-- **Python 3.8+**
+- **Python 3.8+** (Uses standard library only — no `pip install` required)
 - **FFmpeg** installed and accessible in your system `PATH`:
   ```bash
   # Fedora
@@ -19,15 +19,18 @@ A lightweight Python utility to convert `.mov` / `.MOV` video files to `.mp4` fo
 
 ## Usage
 
-Place `.mov` or `.MOV` files into a `videos/` folder (or adjust the path in [main.py](main.py)), then run:
+Place `.mov` or `.MOV` files into a `videos/` folder, then run:
 
 ```bash
 python3 main.py
 ```
 
+Converted `.mp4` videos will be saved into `converted_videos/`.
+
 ### Options
 
 In [main.py](main.py):
-- `remux_only=False` (default): Full transcode to universal H.264 video + AAC audio with web streaming optimization (`+faststart`).
-- `remux_only=True`: Instant stream copy without re-encoding (near-instantaneous, lossless quality, but retains source codecs).
+- `output_dir`: Target directory for converted files (defaults to `./converted_videos`).
+- `remux_only=True` (default): Instant stream copy without re-encoding (near-instantaneous, lossless quality).
+- `remux_only=False`: Full transcode to universal H.264 video + AAC audio with web streaming optimization (`+faststart`).
 

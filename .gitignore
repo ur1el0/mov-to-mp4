@@ -1,5 +1,7 @@
 # Large video files (do not commit media to git)
 videos/
+converted_videos/
+output/
 *.mov
 *.MOV
 *.mp4

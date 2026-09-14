@@ -21,6 +21,8 @@ def convert_mov_to_mp4(
     else:
         output_path = Path(output_file)
 
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
     if remux_only:
         # Stream copy: No re-encoding
         cmd = [
@@ -61,23 +63,38 @@ def convert_mov_to_mp4(
         print(f"Conversion failed:\n{err.stderr}")
 
 
-def batch_convert_directory(folder_path: str, remux_only: bool = False) -> None:
-    """Finds all .mov files in a directory and converts them."""
+def batch_convert_directory(
+    folder_path: str, output_dir: str = None, remux_only: bool = True
+) -> None:
+    """Finds all .mov files in a directory and converts them.
+    
+    :param folder_path: Path to the directory containing .mov files
+    :param output_dir: Directory where .mp4 files will be saved (optional)
+    :param remux_only: If True, copies streams without re-encoding
+    """
     folder = Path(folder_path)
-    mov_files = list(folder.glob("*.mov")) + list(folder.glob("*.MOV"))
+    if not folder.is_dir():
+        print(f"Directory not found: {folder_path}")
+        return
+
+    mov_files = sorted(set(folder.glob("*.mov")) | set(folder.glob("*.MOV")))
 
     if not mov_files:
-        print("No .mov files found.")
+        print(f"No .mov files found in {folder_path}.")
         return
+
+    out_folder = Path(output_dir) if output_dir else folder
+    out_folder.mkdir(parents=True, exist_ok=True)
 
     for mov_path in mov_files:
         print(f"Processing: {mov_path.name}...")
-        convert_mov_to_mp4(str(mov_path), remux_only=remux_only)
+        target_path = out_folder / f"{mov_path.stem}.mp4"
+        convert_mov_to_mp4(str(mov_path), output_file=str(target_path), remux_only=remux_only)
 
 
 if __name__ == "__main__":
     # Example single file conversion:
-    # convert_mov_to_mp4("sample.mov")
+    # convert_mov_to_mp4("sample.mov", output_file="sample.mp4", remux_only=True)
 
-    # Example batch directory conversion:
-    batch_convert_directory("./videos", remux_only=True)
+    # Batch conversion with separate output folder:
+    batch_convert_directory("./videos", output_dir="./converted_videos", remux_only=True)
