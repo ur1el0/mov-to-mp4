@@ -1,10 +1,11 @@
-# Large video files
+# Local files (scripts, videos)
 videos/
 converted_videos/
 output/
 *.mov
 *.MOV
 *.mp4
+context/
 
 # Python bytecode and environments
 __pycache__/
@@ -19,4 +20,5 @@ env/
 Thumbs.db
 .vscode/
 .idea/
+
 

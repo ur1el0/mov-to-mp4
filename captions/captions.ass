@@ -1,0 +1,38 @@
+[Script Info]
+Title: EOP101 IT Jargon Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1,2,40,40,480,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,00:00:00.50,00:00:04.50,Default,,0,0,0,,Welcome back to my EOP101 study corner.
+Dialogue: 0,00:00:04.60,00:00:09.80,Default,,0,0,0,,Today, we're decoding ten everyday words that\Nmean something completely different in IT jargon.
+Dialogue: 0,00:00:10.00,00:00:13.20,Default,,0,0,0,,Starting with a {\c&H00D7FF&}{\b1}BUG{\b0}{\c&HFFFFFF&}—\Nit’s not an insect,
+Dialogue: 0,00:00:13.30,00:00:16.30,Default,,0,0,0,,but an unexpected code defect.
+Dialogue: 0,00:00:16.50,00:00:19.20,Default,,0,0,0,,And a {\c&H00D7FF&}{\b1}COOKIE{\b0}{\c&HFFFFFF&} isn’t a baked snack,
+Dialogue: 0,00:00:19.30,00:00:23.00,Default,,0,0,0,,but client-side session data\Nstored in your browser.
+Dialogue: 0,00:00:23.20,00:00:26.20,Default,,0,0,0,,To {\c&H00D7FF&}{\b1}BOOT{\b0}{\c&HFFFFFF&} doesn't mean footwear;
+Dialogue: 0,00:00:26.30,00:00:30.00,Default,,0,0,0,,it's loading the OS kernel\Ninto volatile RAM.
+Dialogue: 0,00:00:30.20,00:00:33.00,Default,,0,0,0,,Need a {\c&H00D7FF&}{\b1}PATCH{\b0}{\c&HFFFFFF&}?\NWe aren't mending torn clothes,
+Dialogue: 0,00:00:33.10,00:00:37.00,Default,,0,0,0,,but applying a targeted\Nsecurity update.
+Dialogue: 0,00:00:37.20,00:00:40.50,Default,,0,0,0,,A {\c&H00D7FF&}{\b1}DRIVER{\b0}{\c&HFFFFFF&} isn't a vehicle operator—
+Dialogue: 0,00:00:40.60,00:00:45.00,Default,,0,0,0,,it's specialized software enabling\NOS-hardware communication.
+Dialogue: 0,00:00:45.20,00:00:48.30,Default,,0,0,0,,And the {\c&H00D7FF&}{\b1}CLOUD{\b0}{\c&HFFFFFF&} isn't sky vapor;
+Dialogue: 0,00:00:48.40,00:00:53.00,Default,,0,0,0,,it's a distributed network\Nof remote hyperscale servers.
+Dialogue: 0,00:00:53.20,00:00:56.30,Default,,0,0,0,,Watch out for a {\c&H00D7FF&}{\b1}VIRUS{\b0}{\c&HFFFFFF&}—\Nit's not a biological illness,
+Dialogue: 0,00:00:56.40,00:01:01.00,Default,,0,0,0,,but self-replicating malicious code\Ntargeting system vulnerabilities.
+Dialogue: 0,00:01:01.20,00:01:04.50,Default,,0,0,0,,When a system {\c&H00D7FF&}{\b1}FREEZES{\b0}{\c&HFFFFFF&},\Nit's not sub-zero ice—
+Dialogue: 0,00:01:04.60,00:01:08.80,Default,,0,0,0,,the UI thread is locked\Nand unresponsive.
+Dialogue: 0,00:01:09.00,00:01:12.20,Default,,0,0,0,,If it {\c&H00D7FF&}{\b1}CRASHES{\b0}{\c&HFFFFFF&},\Nthat's no physical collision—
+Dialogue: 0,00:01:12.30,00:01:16.50,Default,,0,0,0,,it's a fatal abnormal\Nprocess termination.
+Dialogue: 0,00:01:16.80,00:01:20.00,Default,,0,0,0,,Finally, {\c&H00D7FF&}{\b1}SPAM{\b0}{\c&HFFFFFF&} isn't\Ncanned luncheon meat—
+Dialogue: 0,00:01:20.10,00:01:24.50,Default,,0,0,0,,it's unsolicited bulk digital messaging\Nflooding your inbox.
+Dialogue: 0,00:01:24.80,00:01:30.00,Default,,0,0,0,,And that’s ten occupational tech terms\Nmastered for EOP101.
+Dialogue: 0,00:01:30.20,00:01:34.50,Default,,0,0,0,,Happy studying!

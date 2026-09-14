@@ -1,0 +1,112 @@
+1
+00:00:00,500 --> 00:00:04,500
+Welcome back to my EOP101 study corner.
+
+2
+00:00:04,600 --> 00:00:09,800
+Today, we're decoding ten everyday words that
+mean something completely different in IT jargon.
+
+3
+00:00:10,000 --> 00:00:13,200
+Starting with a <font color="#FFD700"><b>BUG</b></font>—
+it’s not an insect,
+
+4
+00:00:13,300 --> 00:00:16,300
+but an unexpected code defect.
+
+5
+00:00:16,500 --> 00:00:19,200
+And a <font color="#FFD700"><b>COOKIE</b></font> isn’t a baked snack,
+
+6
+00:00:19,300 --> 00:00:23,000
+but client-side session data
+stored in your browser.
+
+7
+00:00:23,200 --> 00:00:26,200
+To <font color="#FFD700"><b>BOOT</b></font> doesn't mean footwear;
+
+8
+00:00:26,300 --> 00:00:30,000
+it's loading the OS kernel
+into volatile RAM.
+
+9
+00:00:30,200 --> 00:00:33,000
+Need a <font color="#FFD700"><b>PATCH</b></font>?
+We aren't mending torn clothes,
+
+10
+00:00:33,100 --> 00:00:37,000
+but applying a targeted
+security update.
+
+11
+00:00:37,200 --> 00:00:40,500
+A <font color="#FFD700"><b>DRIVER</b></font> isn't a vehicle operator—
+
+12
+00:00:40,600 --> 00:00:45,000
+it's specialized software enabling
+OS-hardware communication.
+
+13
+00:00:45,200 --> 00:00:48,300
+And the <font color="#FFD700"><b>CLOUD</b></font> isn't sky vapor;
+
+14
+00:00:48,400 --> 00:00:53,000
+it's a distributed network
+of remote hyperscale servers.
+
+15
+00:00:53,200 --> 00:00:56,300
+Watch out for a <font color="#FFD700"><b>VIRUS</b></font>—
+it's not a biological illness,
+
+16
+00:00:56,400 --> 00:01:01,000
+but self-replicating malicious code
+targeting system vulnerabilities.
+
+17
+00:01:01,200 --> 00:01:04,500
+When a system <font color="#FFD700"><b>FREEZES</b></font>,
+it's not sub-zero ice—
+
+18
+00:01:04,600 --> 00:01:08,800
+the UI thread is locked
+and unresponsive.
+
+19
+00:01:09,000 --> 00:01:12,200
+If it <font color="#FFD700"><b>CRASHES</b></font>,
+that's no physical collision—
+
+20
+00:01:12,300 --> 00:01:16,500
+it's a fatal abnormal
+process termination.
+
+21
+00:01:16,800 --> 00:01:20,000
+Finally, <font color="#FFD700"><b>SPAM</b></font> isn't
+canned luncheon meat—
+
+22
+00:01:20,100 --> 00:01:24,500
+it's unsolicited bulk digital messaging
+flooding your inbox.
+
+23
+00:01:24,800 --> 00:01:30,000
+And that’s ten occupational tech terms
+mastered for EOP101.
+
+24
+00:01:30,200 --> 00:01:34,500
+Happy studying!
