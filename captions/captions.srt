@@ -9,7 +9,7 @@ mean something completely different in IT jargon.
 
 3
 00:00:10,000 --> 00:00:13,200
-Starting with a <font color="#FFD700"><b>BUG</b></font>—
+Starting with a BUG—
 it’s not an insect,
 
 4
@@ -18,7 +18,7 @@ but an unexpected code defect.
 
 5
 00:00:16,500 --> 00:00:19,200
-And a <font color="#FFD700"><b>COOKIE</b></font> isn’t a baked snack,
+And a COOKIE isn’t a baked snack,
 
 6
 00:00:19,300 --> 00:00:23,000
@@ -27,7 +27,7 @@ stored in your browser.
 
 7
 00:00:23,200 --> 00:00:26,200
-To <font color="#FFD700"><b>BOOT</b></font> doesn't mean footwear;
+To BOOT doesn't mean footwear;
 
 8
 00:00:26,300 --> 00:00:30,000
@@ -36,7 +36,7 @@ into volatile RAM.
 
 9
 00:00:30,200 --> 00:00:33,000
-Need a <font color="#FFD700"><b>PATCH</b></font>?
+Need a PATCH?
 We aren't mending torn clothes,
 
 10
@@ -46,7 +46,7 @@ security update.
 
 11
 00:00:37,200 --> 00:00:40,500
-A <font color="#FFD700"><b>DRIVER</b></font> isn't a vehicle operator—
+A DRIVER isn't a vehicle operator—
 
 12
 00:00:40,600 --> 00:00:45,000
@@ -55,7 +55,7 @@ OS-hardware communication.
 
 13
 00:00:45,200 --> 00:00:48,300
-And the <font color="#FFD700"><b>CLOUD</b></font> isn't sky vapor;
+And the CLOUD isn't sky vapor;
 
 14
 00:00:48,400 --> 00:00:53,000
@@ -64,7 +64,7 @@ of remote hyperscale servers.
 
 15
 00:00:53,200 --> 00:00:56,300
-Watch out for a <font color="#FFD700"><b>VIRUS</b></font>—
+Watch out for a VIRUS—
 it's not a biological illness,
 
 16
@@ -74,7 +74,7 @@ targeting system vulnerabilities.
 
 17
 00:01:01,200 --> 00:01:04,500
-When a system <font color="#FFD700"><b>FREEZES</b></font>,
+When a system FREEZES,
 it's not sub-zero ice—
 
 18
@@ -84,7 +84,7 @@ and unresponsive.
 
 19
 00:01:09,000 --> 00:01:12,200
-If it <font color="#FFD700"><b>CRASHES</b></font>,
+If it CRASHES,
 that's no physical collision—
 
 20
@@ -94,7 +94,7 @@ process termination.
 
 21
 00:01:16,800 --> 00:01:20,000
-Finally, <font color="#FFD700"><b>SPAM</b></font> isn't
+Finally, SPAM isn't
 canned luncheon meat—
 
 22

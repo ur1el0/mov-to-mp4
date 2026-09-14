@@ -154,23 +154,19 @@ def format_srt_time(time_str: str) -> str:
     return f"{parts[0]},{millis}"
 
 
-def generate_srt(output_path: Path, color_hex: str = "#FFD700") -> None:
-    """Generates an .srt file with HTML font color highlighting."""
+def generate_srt(output_path: Path) -> None:
+    """Generates a clean .srt file for CapCut without broken HTML tags."""
     lines = []
     for idx, (start, end, text) in enumerate(SEGMENTS, start=1):
         srt_start = format_srt_time(start)
         srt_end = format_srt_time(end)
 
-        styled_text = text
-        for term in HIGHLIGHT_TERMS:
-            styled_text = styled_text.replace(
-                term, f'<font color="{color_hex}"><b>{term}</b></font>'
-            )
-
-        lines.append(f"{idx}\n{srt_start} --> {srt_end}\n{styled_text}\n")
+        # CapCut does not support HTML tags (<font>, <b>); it displays them literally.
+        # We keep the jargon cleanly capitalized (e.g. BUG) so it renders cleanly.
+        lines.append(f"{idx}\n{srt_start} --> {srt_end}\n{text}\n")
 
     output_path.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Generated SRT: {output_path}")
+    print(f"Generated clean SRT for CapCut: {output_path}")
 
 
 def generate_ass(output_path: Path, font_size: int = 44, margin_v: int = 480) -> None:
@@ -210,3 +206,4 @@ if __name__ == "__main__":
 
     generate_srt(out_dir / "captions.srt")
     generate_ass(out_dir / "captions.ass")
+
