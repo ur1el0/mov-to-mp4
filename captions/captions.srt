@@ -1,111 +1,163 @@
 1
-00:00:00,200 --> 00:00:02,800
+00:00:00,300 --> 00:00:02,950
 Welcome back to my EOP101 study corner.
 
 2
-00:00:03,000 --> 00:00:05,500
+00:00:03,250 --> 00:00:05,450
 Today, we're decoding ten everyday words
 
 3
-00:00:05,600 --> 00:00:08,300
-that mean something completely different in IT jargon.
+00:00:05,500 --> 00:00:06,900
+that mean something completely different
 
 4
-00:00:08,500 --> 00:00:10,500
-Starting with a BUG—
+00:00:06,900 --> 00:00:08,250
+in IT workplace jargon.
 
 5
-00:00:10,600 --> 00:00:12,700
-it’s not an insect,
+00:00:08,600 --> 00:00:10,350
+Starting with a BUG—
 
 6
-00:00:13,000 --> 00:00:16,800
-but an unexpected code defect.
+00:00:11,550 --> 00:00:12,700
+it’s not an insect,
 
 7
-00:00:17,500 --> 00:00:20,200
-And a COOKIE isn’t a baked snack,
+00:00:13,700 --> 00:00:17,050
+but an unexpected code defect.
 
 8
-00:00:20,500 --> 00:00:24,200
-but client-side session data stored in your browser.
+00:00:18,150 --> 00:00:20,250
+And a COOKIE isn’t a baked snack,
 
 9
-00:00:25,000 --> 00:00:27,600
-To BOOT doesn't mean footwear;
+00:00:20,850 --> 00:00:22,500
+but client-side session data
 
 10
-00:00:27,800 --> 00:00:31,800
-it's loading the OS kernel into volatile RAM.
+00:00:22,500 --> 00:00:24,200
+stored in your browser.
 
 11
-00:00:32,400 --> 00:00:34,800
-Need a PATCH?
+00:00:25,450 --> 00:00:27,550
+To BOOT doesn't mean footwear;
 
 12
-00:00:34,900 --> 00:00:37,200
-We aren't mending torn clothes,
+00:00:28,650 --> 00:00:30,250
+it's loading the OS kernel
 
 13
-00:00:37,300 --> 00:00:39,800
-but applying a targeted security update.
+00:00:30,250 --> 00:00:31,850
+into volatile RAM.
 
 14
-00:00:40,500 --> 00:00:43,200
-A DRIVER isn't a vehicle operator—
+00:00:32,750 --> 00:00:34,000
+Need a PATCH?
 
 15
-00:00:43,500 --> 00:00:47,800
-it's specialized software enabling OS-hardware communication.
+00:00:34,050 --> 00:00:36,150
+We aren't mending torn clothes,
 
 16
-00:00:48,500 --> 00:00:51,000
-And the CLOUD isn't sky vapor;
+00:00:36,700 --> 00:00:39,450
+but applying a targeted security update.
 
 17
-00:00:51,200 --> 00:00:55,600
-it's a distributed network of remote hyperscale servers.
+00:00:40,900 --> 00:00:43,150
+A DRIVER isn't a vehicle operator—
 
 18
-00:00:56,500 --> 00:00:58,800
-Watch out for a VIRUS—
+00:00:43,850 --> 00:00:45,600
+it's specialized software enabling
 
 19
+00:00:45,600 --> 00:00:47,450
+OS-hardware communication.
+
+20
+00:00:48,950 --> 00:00:50,750
+And the CLOUD isn't sky vapor;
+
+21
+00:00:51,600 --> 00:00:53,500
+it's a distributed network
+
+22
+00:00:53,500 --> 00:00:55,500
+of remote hyperscale servers.
+
+23
+00:00:56,950 --> 00:00:58,400
+Watch out for a VIRUS—
+
+24
 00:00:58,900 --> 00:01:01,200
 it's not a biological illness,
 
-20
-00:01:01,300 --> 00:01:05,800
-but self-replicating malicious code targeting system vulnerabilities.
-
-21
-00:01:07,000 --> 00:01:10,500
-When a system FREEZES, it's not sub-zero ice—
-
-22
-00:01:10,800 --> 00:01:14,000
-the UI thread is locked and unresponsive.
-
-23
-00:01:14,500 --> 00:01:17,500
-If it CRASHES, that's no physical collision—
-
-24
-00:01:17,800 --> 00:01:21,000
-it's a fatal abnormal process termination.
-
 25
-00:01:21,500 --> 00:01:24,500
-Finally, SPAM isn't canned luncheon meat—
+00:01:01,300 --> 00:01:03,500
+but self-replicating malicious code
 
 26
-00:01:24,800 --> 00:01:29,000
-it's unsolicited bulk digital messaging flooding your inbox.
+00:01:03,500 --> 00:01:05,800
+targeting system vulnerabilities.
 
 27
-00:01:30,000 --> 00:01:34,000
-And that’s ten occupational tech terms mastered for EOP101.
+00:01:07,850 --> 00:01:09,500
+When a system FREEZES,
 
 28
-00:01:34,200 --> 00:01:36,500
+00:01:09,500 --> 00:01:11,250
+it's not sub-zero ice—
+
+29
+00:01:11,500 --> 00:01:12,800
+the UI thread is locked
+
+30
+00:01:12,800 --> 00:01:14,250
+and unresponsive.
+
+31
+00:01:14,500 --> 00:01:16,000
+If it CRASHES,
+
+32
+00:01:16,000 --> 00:01:17,550
+that's no physical collision—
+
+33
+00:01:18,450 --> 00:01:19,700
+it's a fatal abnormal
+
+34
+00:01:19,700 --> 00:01:20,950
+process termination.
+
+35
+00:01:21,800 --> 00:01:23,500
+Finally, SPAM isn't
+
+36
+00:01:23,500 --> 00:01:25,450
+canned luncheon meat—
+
+37
+00:01:25,800 --> 00:01:27,800
+it's unsolicited bulk digital messaging
+
+38
+00:01:27,800 --> 00:01:29,800
+flooding your inbox.
+
+39
+00:01:30,700 --> 00:01:32,500
+And that’s ten tech terms
+
+40
+00:01:32,500 --> 00:01:33,800
+mastered for EOP101.
+
+41
+00:01:33,900 --> 00:01:35,800
 Happy studying!
