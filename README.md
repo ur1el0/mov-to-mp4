@@ -30,3 +30,4 @@ python3 main.py
 In [main.py](main.py):
 - `remux_only=False` (default): Full transcode to universal H.264 video + AAC audio with web streaming optimization (`+faststart`).
 - `remux_only=True`: Instant stream copy without re-encoding (near-instantaneous, lossless quality, but retains source codecs).
+

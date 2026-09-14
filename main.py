@@ -80,4 +80,4 @@ if __name__ == "__main__":
     # convert_mov_to_mp4("sample.mov")
 
     # Example batch directory conversion:
-    batch_convert_directory("./videos", remux_only=False)
+    batch_convert_directory("./videos", remux_only=True)
