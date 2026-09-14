@@ -1,0 +1,19 @@
+# Large video files (do not commit media to git)
+videos/
+*.mov
+*.MOV
+*.mp4
+
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
