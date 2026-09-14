@@ -1,4 +1,4 @@
-# Large video files (do not commit media to git)
+# Large video files
 videos/
 converted_videos/
 output/
