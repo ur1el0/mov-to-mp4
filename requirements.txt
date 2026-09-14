@@ -1,0 +1,5 @@
+# Zero external Python dependencies required.
+# This project uses Python's built-in standard library only (subprocess, pathlib).
+#
+# System Requirement:
+# FFmpeg (https://ffmpeg.org/) must be installed and available in your PATH.
