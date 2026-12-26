@@ -6,6 +6,7 @@ output/
 *.MOV
 *.mp4
 context/
+captions/
 
 # Python bytecode and environments
 __pycache__/
